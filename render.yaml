@@ -1,8 +1,7 @@
 services:
   - type: web
-    name: pet-app-server
+    name: pet-api
     runtime: node
-    plan: free
     buildCommand: npm install
     startCommand: npm start
     envVars:
@@ -10,5 +9,3 @@ services:
         value: production
       - key: PORT
         value: 10000
-      - key: JWT_SECRET
-        generateValue: true
